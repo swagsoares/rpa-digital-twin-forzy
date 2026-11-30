@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rpa-digital-twin"
+version = "2.0.0"
+description = "AI for RPA aplicada ao Digital Twin de um motor elétrico (versão final, Sprint 4)"
+authors = [
+  { name = "Arthur Baptista - RM565346" },
+  { name = "João - RM561738" },
+  { name = "Nelson - RM565603" },
+  { name = "Pietro Boroto Rodrigues - RM562407" },
+  { name = "Vitor Soares Gonçalves - RM566181" }
+]
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31.0",
+  "beautifulsoup4>=4.12.0",
+  "pypdf>=4.0.0",
+  "pandas>=2.0.0",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "joblib>=1.3"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

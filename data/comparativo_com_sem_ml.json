@@ -1,0 +1,207 @@
+{
+  "com_ml": {
+    "total_leituras": 288,
+    "taxa_alarme_falso_operacao_normal": 0.0,
+    "falhas_injetadas_detectadas": 3,
+    "falhas_injetadas_total": 3,
+    "leituras_com_falha_sinalizadas": 0.5476,
+    "fases": [
+      {
+        "cenario": "Operação normal",
+        "falha_injetada": "nenhuma",
+        "leituras": 100,
+        "normal": 100,
+        "alerta": 0,
+        "critico": 0,
+        "primeiro_alerta": null,
+        "primeiro_critico": null,
+        "antecedencia_alerta_antes_critico_min": null,
+        "motivo_do_primeiro_alerta": [],
+        "leituras_em_que_so_o_ml_alertou": 0,
+        "score_ml_medio": 0.033
+      },
+      {
+        "cenario": "Obstrução da ventilação",
+        "falha_injetada": "aquecimento_enrolamento",
+        "leituras": 60,
+        "normal": 41,
+        "alerta": 11,
+        "critico": 8,
+        "primeiro_alerta": "2026-11-28T21:10:00",
+        "primeiro_critico": "2026-11-29T01:20:00",
+        "antecedencia_alerta_antes_critico_min": 250.0,
+        "motivo_do_primeiro_alerta": [
+          "modelo de ML: score de anomalia 0.61 ≥ 0,55"
+        ],
+        "leituras_em_que_so_o_ml_alertou": 4,
+        "score_ml_medio": 0.243
+      },
+      {
+        "cenario": "Pós-manutenção",
+        "falha_injetada": "nenhuma",
+        "leituras": 20,
+        "normal": 20,
+        "alerta": 0,
+        "critico": 0,
+        "primeiro_alerta": null,
+        "primeiro_critico": null,
+        "antecedencia_alerta_antes_critico_min": null,
+        "motivo_do_primeiro_alerta": [],
+        "leituras_em_que_so_o_ml_alertou": 0,
+        "score_ml_medio": 0.04
+      },
+      {
+        "cenario": "Desgaste de rolamento",
+        "falha_injetada": "rolamento",
+        "leituras": 60,
+        "normal": 14,
+        "alerta": 33,
+        "critico": 13,
+        "primeiro_alerta": "2026-11-29T08:10:00",
+        "primeiro_critico": "2026-11-29T13:50:00",
+        "antecedencia_alerta_antes_critico_min": 340.0,
+        "motivo_do_primeiro_alerta": [
+          "modelo de ML: score de anomalia 0.63 ≥ 0,55"
+        ],
+        "leituras_em_que_so_o_ml_alertou": 12,
+        "score_ml_medio": 0.584
+      },
+      {
+        "cenario": "Sobrecarga mecânica",
+        "falha_injetada": "sobrecarga",
+        "leituras": 48,
+        "normal": 21,
+        "alerta": 16,
+        "critico": 11,
+        "primeiro_alerta": "2026-11-29T17:10:00",
+        "primeiro_critico": "2026-11-29T21:00:00",
+        "antecedencia_alerta_antes_critico_min": 230.0,
+        "motivo_do_primeiro_alerta": [
+          "modelo de ML: score de anomalia 0.61 ≥ 0,55"
+        ],
+        "leituras_em_que_so_o_ml_alertou": 6,
+        "score_ml_medio": 0.478
+      }
+    ]
+  },
+  "sem_ml": {
+    "total_leituras": 288,
+    "taxa_alarme_falso_operacao_normal": 0.0,
+    "falhas_injetadas_detectadas": 3,
+    "falhas_injetadas_total": 3,
+    "leituras_com_falha_sinalizadas": 0.4167,
+    "fases": [
+      {
+        "cenario": "Operação normal",
+        "falha_injetada": "nenhuma",
+        "leituras": 100,
+        "normal": 100,
+        "alerta": 0,
+        "critico": 0,
+        "primeiro_alerta": null,
+        "primeiro_critico": null,
+        "antecedencia_alerta_antes_critico_min": null,
+        "motivo_do_primeiro_alerta": [],
+        "leituras_em_que_so_o_ml_alertou": 0,
+        "score_ml_medio": 0.0
+      },
+      {
+        "cenario": "Obstrução da ventilação",
+        "falha_injetada": "aquecimento_enrolamento",
+        "leituras": 60,
+        "normal": 45,
+        "alerta": 7,
+        "critico": 8,
+        "primeiro_alerta": "2026-11-28T23:50:00",
+        "primeiro_critico": "2026-11-29T01:20:00",
+        "antecedencia_alerta_antes_critico_min": 90.0,
+        "motivo_do_primeiro_alerta": [
+          "enrolamento ≥ alarme do manual (140 °C)"
+        ],
+        "leituras_em_que_so_o_ml_alertou": 0,
+        "score_ml_medio": 0.0
+      },
+      {
+        "cenario": "Pós-manutenção",
+        "falha_injetada": "nenhuma",
+        "leituras": 20,
+        "normal": 20,
+        "alerta": 0,
+        "critico": 0,
+        "primeiro_alerta": null,
+        "primeiro_critico": null,
+        "antecedencia_alerta_antes_critico_min": null,
+        "motivo_do_primeiro_alerta": [],
+        "leituras_em_que_so_o_ml_alertou": 0,
+        "score_ml_medio": 0.0
+      },
+      {
+        "cenario": "Desgaste de rolamento",
+        "falha_injetada": "rolamento",
+        "leituras": 60,
+        "normal": 26,
+        "alerta": 21,
+        "critico": 13,
+        "primeiro_alerta": "2026-11-29T10:20:00",
+        "primeiro_critico": "2026-11-29T13:50:00",
+        "antecedencia_alerta_antes_critico_min": 210.0,
+        "motivo_do_primeiro_alerta": [
+          "vibração 4.8 mm/s ≥ 4,5 mm/s"
+        ],
+        "leituras_em_que_so_o_ml_alertou": 0,
+        "score_ml_medio": 0.0
+      },
+      {
+        "cenario": "Sobrecarga mecânica",
+        "falha_injetada": "sobrecarga",
+        "leituras": 48,
+        "normal": 27,
+        "alerta": 10,
+        "critico": 11,
+        "primeiro_alerta": "2026-11-29T18:30:00",
+        "primeiro_critico": "2026-11-29T21:00:00",
+        "antecedencia_alerta_antes_critico_min": 150.0,
+        "motivo_do_primeiro_alerta": [
+          "corrente 113% da nominal (≥ 110%)"
+        ],
+        "leituras_em_que_so_o_ml_alertou": 0,
+        "score_ml_medio": 0.0
+      }
+    ]
+  },
+  "comparativo": [
+    {
+      "cenario": "Obstrução da ventilação",
+      "alerta_com_ml": "2026-11-28T21:10:00",
+      "alerta_sem_ml": "2026-11-28T23:50:00",
+      "antecedencia_com_ml_min": 250.0,
+      "antecedencia_sem_ml_min": 90.0,
+      "motivo_primeiro_alerta_com_ml": [
+        "modelo de ML: score de anomalia 0.61 ≥ 0,55"
+      ],
+      "leituras_so_ml": 4
+    },
+    {
+      "cenario": "Desgaste de rolamento",
+      "alerta_com_ml": "2026-11-29T08:10:00",
+      "alerta_sem_ml": "2026-11-29T10:20:00",
+      "antecedencia_com_ml_min": 340.0,
+      "antecedencia_sem_ml_min": 210.0,
+      "motivo_primeiro_alerta_com_ml": [
+        "modelo de ML: score de anomalia 0.63 ≥ 0,55"
+      ],
+      "leituras_so_ml": 12
+    },
+    {
+      "cenario": "Sobrecarga mecânica",
+      "alerta_com_ml": "2026-11-29T17:10:00",
+      "alerta_sem_ml": "2026-11-29T18:30:00",
+      "antecedencia_com_ml_min": 230.0,
+      "antecedencia_sem_ml_min": 150.0,
+      "motivo_primeiro_alerta_com_ml": [
+        "modelo de ML: score de anomalia 0.61 ≥ 0,55"
+      ],
+      "leituras_so_ml": 6
+    }
+  ]
+}

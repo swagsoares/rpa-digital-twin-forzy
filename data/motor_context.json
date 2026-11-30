@@ -1,0 +1,275 @@
+{
+  "source_name": "WEG W22Xd - Manual de instalação, operação e manutenção de motores",
+  "source_url": "https://static.weg.net/medias/downloadcenter/haa/h3e/WEG-w22xd-flameproof-motors-installation-operation-and-maintenance-manual-13564560-manual-english-web.pdf",
+  "source_type": "manual_pdf_oficial",
+  "collected_with": "web_scraping",
+  "temperature_limits": [
+    {
+      "component": "winding",
+      "application": "rib_cooled",
+      "alarm_c": 140,
+      "trip_c": 155,
+      "note": "Valor extraído automaticamente da tabela do manual oficial."
+    },
+    {
+      "component": "bearing",
+      "application": "rolling_bearing",
+      "alarm_c": 110,
+      "trip_c": 120,
+      "note": "Valor extraído automaticamente da tabela do manual oficial."
+    },
+    {
+      "component": "bearing",
+      "application": "sleeve_bearing",
+      "alarm_c": 100,
+      "trip_c": 110,
+      "note": "Valor extraído automaticamente da tabela do manual oficial."
+    }
+  ],
+  "operating_conditions": {
+    "max_ambient_c": 40,
+    "min_ambient_c": -20,
+    "max_altitude_m": 1000,
+    "voltage_tolerance_percent": 10,
+    "note": "Condições de referência para a simulação. Em uma aplicação real, a placa do motor e o manual do modelo instalado têm prioridade."
+  },
+  "troubleshooting": [
+    {
+      "symptom": "motor_overheating",
+      "manual_section": "Tabela 10-1 – Stator winding becomes very hot under load",
+      "origin": "web_scraping",
+      "possible_causes": [
+        "Insufficient cooling due to dirty air channels",
+        "Fans operating in the wrong direction",
+        "Overload",
+        "High number of starts or very high moment of inertia",
+        "Very high voltage, leading to iron losses are very high",
+        "Very low voltage, leading to current is very high",
+        "Interruption on a power supply cable or on winding phase",
+        "Rotor drags against the stator",
+        "The operating condition doesn’t correspond to the nameplate data",
+        "Power supply unbalance (burnt fuse, wrong control)",
+        "Dirty windings",
+        "Interrupted air tubes"
+      ],
+      "corrective_actions": [
+        "Open and clean the air channels",
+        "Correct the rotation direction of the fans",
+        "Measure the stator current, decrease the load and analyze the motor application",
+        "Reduce the number of starts",
+        "Don’t exceed the rated voltage by 110% except when specified on the nameplate",
+        "Check the power supply voltage and the motor voltage drop",
+        "Measure the current in all phases and correct it",
+        "Check the air-gap, operation conditions (vibration...), bearing conditions",
+        "Maintain the operation condition according to the nameplate or reduce the load",
+        "Check if there is voltage unbalance or operation with two phases and correct it",
+        "Clean"
+      ],
+      "pairs": [
+        {
+          "cause": "Insufficient cooling due to dirty air channels",
+          "action": "Open and clean the air channels"
+        },
+        {
+          "cause": "Fans operating in the wrong direction",
+          "action": "Correct the rotation direction of the fans"
+        },
+        {
+          "cause": "Overload",
+          "action": "Measure the stator current, decrease the load and analyze the motor application"
+        },
+        {
+          "cause": "High number of starts or very high moment of inertia",
+          "action": "Reduce the number of starts"
+        },
+        {
+          "cause": "Very high voltage, leading to iron losses are very high",
+          "action": "Don’t exceed the rated voltage by 110% except when specified on the nameplate"
+        },
+        {
+          "cause": "Very low voltage, leading to current is very high",
+          "action": "Check the power supply voltage and the motor voltage drop"
+        },
+        {
+          "cause": "Interruption on a power supply cable or on winding phase",
+          "action": "Measure the current in all phases and correct it"
+        },
+        {
+          "cause": "Rotor drags against the stator",
+          "action": "Check the air-gap, operation conditions (vibration...), bearing conditions"
+        },
+        {
+          "cause": "The operating condition doesn’t correspond to the nameplate data",
+          "action": "Maintain the operation condition according to the nameplate or reduce the load"
+        },
+        {
+          "cause": "Power supply unbalance (burnt fuse, wrong control)",
+          "action": "Check if there is voltage unbalance or operation with two phases and correct it"
+        },
+        {
+          "cause": "Dirty windings",
+          "action": "Clean"
+        }
+      ]
+    },
+    {
+      "symptom": "bearing_overheating",
+      "manual_section": "Tabela 10-2 – Bearing overheating",
+      "origin": "web_scraping",
+      "possible_causes": [
+        "Excess of grease",
+        "Excessive axial or radial load",
+        "Unsatisfactory engagement of connecting gears. To be reconditioned. Bent shaft / excessive vibration",
+        "Lack of grease",
+        "Hardening of grease results in locking of rolling elements",
+        "Foreign body in the grease"
+      ],
+      "corrective_actions": [
+        "Remove the grease drain plug and let the motor run until the excess of grease comes out",
+        "Decrease the belt-tension",
+        "Correct the shaft and check the rotor balance. Check the source of the vibration and correct it",
+        "Add grease to the bearing",
+        "Replace the bearings",
+        "Wash the bearings and lubricate"
+      ],
+      "pairs": [
+        {
+          "cause": "Excess of grease",
+          "action": "Remove the grease drain plug and let the motor run until the excess of grease comes out"
+        },
+        {
+          "cause": "Excessive axial or radial load",
+          "action": "Decrease the belt-tension"
+        },
+        {
+          "cause": "Unsatisfactory engagement of connecting gears. To be reconditioned. Bent shaft / excessive vibration",
+          "action": "Correct the shaft and check the rotor balance. Check the source of the vibration and correct it"
+        },
+        {
+          "cause": "Lack of grease",
+          "action": "Add grease to the bearing"
+        },
+        {
+          "cause": "Hardening of grease results in locking of rolling elements",
+          "action": "Replace the bearings"
+        },
+        {
+          "cause": "Foreign body in the grease",
+          "action": "Wash the bearings and lubricate"
+        }
+      ]
+    },
+    {
+      "symptom": "abnormal_noise_or_vibration",
+      "manual_section": "Tabela 10-1 – Abnormal noise / Noisy operation",
+      "origin": "web_scraping",
+      "possible_causes": [
+        "Mechanical causes",
+        "The noise normally decreases when the rotation drops",
+        "see also: \" Noisy operation when uncoupled” Electric causes",
+        "The noise disappears when the motor is switched-off. Contact WEG",
+        "When coupled noise appears",
+        "When uncoupled the noise disappears. Defect on the transmission components or the driven machine",
+        "Defect on the gear transmission",
+        "Base not aligned/leveled",
+        "Defective balance of the components or the driven machine",
+        "Defective coupling",
+        "Wrong rotation direction of the motor",
+        "Noise continues during deceleration after switching-off the voltage",
+        "Interruption on one phase of the stator winding",
+        "Fastening bolts loose",
+        "The rotor balance conditions get worse after coupling assembly",
+        "Resonance of foundation",
+        "Motor frame bending",
+        "Bent shaft",
+        "The shaft may be bent",
+        "Non-uniform air-gap"
+      ],
+      "corrective_actions": [
+        "Check the power transmission, the coupling and the alignment",
+        "Align the driven system",
+        "Realign/level the motor and the driven machine",
+        "Perform new balance",
+        "Repair or replace the coupling",
+        "Invert 2 phase connection. Noisy operation when uncoupled. Unbalance",
+        "Perform new balancing",
+        "Measure the current input of all the connecting cables",
+        "Retighten and lock the bolts",
+        "Balance the coupling",
+        "Adjust the foundation",
+        "Check base flatness",
+        "Check the rotor balance and the eccentricity",
+        "Check the shaft bending or the wearing of the bearings"
+      ],
+      "pairs": [
+        {
+          "cause": "When uncoupled the noise disappears. Defect on the transmission components or the driven machine",
+          "action": "Check the power transmission, the coupling and the alignment"
+        },
+        {
+          "cause": "Defect on the gear transmission",
+          "action": "Align the driven system"
+        },
+        {
+          "cause": "Base not aligned/leveled",
+          "action": "Realign/level the motor and the driven machine"
+        },
+        {
+          "cause": "Defective balance of the components or the driven machine",
+          "action": "Perform new balance"
+        },
+        {
+          "cause": "Defective coupling",
+          "action": "Repair or replace the coupling"
+        },
+        {
+          "cause": "Wrong rotation direction of the motor",
+          "action": "Invert 2 phase connection. Noisy operation when uncoupled. Unbalance"
+        },
+        {
+          "cause": "Noise continues during deceleration after switching-off the voltage",
+          "action": "Perform new balancing"
+        },
+        {
+          "cause": "Interruption on one phase of the stator winding",
+          "action": "Measure the current input of all the connecting cables"
+        },
+        {
+          "cause": "Fastening bolts loose",
+          "action": "Retighten and lock the bolts"
+        },
+        {
+          "cause": "The rotor balance conditions get worse after coupling assembly",
+          "action": "Balance the coupling"
+        },
+        {
+          "cause": "Resonance of foundation",
+          "action": "Adjust the foundation"
+        },
+        {
+          "cause": "Motor frame bending",
+          "action": "Check base flatness"
+        },
+        {
+          "cause": "The shaft may be bent",
+          "action": "Check the rotor balance and the eccentricity"
+        },
+        {
+          "cause": "Non-uniform air-gap",
+          "action": "Check the shaft bending or the wearing of the bearings"
+        }
+      ]
+    }
+  ],
+  "collected_at_utc": "2026-11-30T23:28:25+00:00",
+  "scraped_evidence": {
+    "manual_downloaded": true,
+    "text_characters": 173870,
+    "temperature_limits_extracted": 3,
+    "temperature_limits_expected": 3,
+    "troubleshooting_symptoms_extracted": 3,
+    "troubleshooting_symptoms_expected": 3,
+    "troubleshooting_actions_extracted": 31,
+    "contains_maintenance_section": true
+  }
+}

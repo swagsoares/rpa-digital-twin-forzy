@@ -1,0 +1,291 @@
+2026-11-30 20:28:25,611 | INFO | contexto técnico coletado via web_scraping | evidências={'manual_downloaded': True, 'text_characters': 173870, 'temperature_limits_extracted': 3, 'temperature_limits_expected': 3, 'troubleshooting_symptoms_extracted': 3, 'troubleshooting_symptoms_expected': 3, 'troubleshooting_actions_extracted': 31, 'contains_maintenance_section': True}
+2026-11-30 20:28:25,672 | INFO | modelo de ML carregado (IsolationForest)
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T00:00:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T00:10:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T00:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T00:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T00:40:00 status=Normal score_ml=0.31 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T00:50:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T01:00:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T01:10:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T01:20:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T01:30:00 status=Normal score_ml=0.05 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T01:40:00 status=Normal score_ml=0.05 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T01:50:00 status=Normal score_ml=0.10 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,704 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T02:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T02:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T02:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T02:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T02:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T02:50:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T03:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T03:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T03:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T03:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T03:40:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T03:50:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T04:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T04:10:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T04:20:00 status=Normal score_ml=0.17 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T04:30:00 status=Normal score_ml=0.07 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T04:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T04:50:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T05:00:00 status=Normal score_ml=0.27 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T05:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,705 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T05:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T05:30:00 status=Normal score_ml=0.05 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T05:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T05:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T06:00:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T06:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T06:20:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T06:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T06:40:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T06:50:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T07:00:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T07:10:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T07:20:00 status=Normal score_ml=0.04 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T07:30:00 status=Normal score_ml=0.04 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T07:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T07:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T08:00:00 status=Normal score_ml=0.25 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T08:10:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T08:20:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,706 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T08:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T08:40:00 status=Normal score_ml=0.21 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T08:50:00 status=Normal score_ml=0.07 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T09:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T09:10:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T09:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T09:30:00 status=Normal score_ml=0.04 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T09:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T09:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T10:00:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T10:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T10:20:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T10:30:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T10:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T10:50:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T11:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T11:10:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T11:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T11:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T11:40:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T11:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T12:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,707 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T12:10:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T12:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T12:30:00 status=Normal score_ml=0.05 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T12:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T12:50:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T13:00:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T13:10:00 status=Normal score_ml=0.08 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T13:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T13:30:00 status=Normal score_ml=0.09 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T13:40:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T13:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T14:00:00 status=Normal score_ml=0.07 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T14:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T14:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T14:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T14:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T14:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T15:00:00 status=Normal score_ml=0.06 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T15:10:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T15:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T15:30:00 status=Normal score_ml=0.06 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,708 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T15:40:00 status=Normal score_ml=0.04 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T15:50:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T16:00:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T16:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T16:20:00 status=Normal score_ml=0.06 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Operação normal leitura=2026-11-28T16:30:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T16:40:00 status=Normal score_ml=0.04 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T16:50:00 status=Normal score_ml=0.24 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T17:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T17:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T17:20:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T17:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T17:40:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T17:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T18:00:00 status=Normal score_ml=0.36 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T18:10:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T18:20:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T18:30:00 status=Normal score_ml=0.29 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T18:40:00 status=Normal score_ml=0.07 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T18:50:00 status=Normal score_ml=0.08 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T19:00:00 status=Normal score_ml=0.26 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,709 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T19:10:00 status=Normal score_ml=0.24 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T19:20:00 status=Normal score_ml=0.06 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T19:30:00 status=Normal score_ml=0.39 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T19:40:00 status=Normal score_ml=0.18 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T19:50:00 status=Normal score_ml=0.15 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T20:00:00 status=Normal score_ml=0.23 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T20:10:00 status=Normal score_ml=0.15 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T20:20:00 status=Normal score_ml=0.37 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T20:30:00 status=Normal score_ml=0.16 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T20:40:00 status=Normal score_ml=0.22 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T20:50:00 status=Normal score_ml=0.30 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T21:00:00 status=Normal score_ml=0.12 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T21:10:00 status=Alerta score_ml=0.61 motivos=modelo de ML: score de anomalia 0,61 ≥ 0,55
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T21:20:00 status=Normal score_ml=0.32 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T21:30:00 status=Normal score_ml=0.37 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T21:40:00 status=Normal score_ml=0.51 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T21:50:00 status=Normal score_ml=0.17 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T22:00:00 status=Normal score_ml=0.11 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T22:10:00 status=Normal score_ml=0.23 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T22:20:00 status=Alerta score_ml=0.66 motivos=modelo de ML: score de anomalia 0,66 ≥ 0,55
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T22:30:00 status=Alerta score_ml=0.56 motivos=modelo de ML: score de anomalia 0,56 ≥ 0,55
+2026-11-30 20:28:25,710 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T22:40:00 status=Normal score_ml=0.26 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T22:50:00 status=Normal score_ml=0.11 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T23:00:00 status=Normal score_ml=0.25 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T23:10:00 status=Normal score_ml=0.24 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T23:20:00 status=Normal score_ml=0.43 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T23:30:00 status=Normal score_ml=0.53 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T23:40:00 status=Normal score_ml=0.16 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-28T23:50:00 status=Alerta score_ml=0.20 motivos=enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T00:00:00 status=Alerta score_ml=0.24 motivos=enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T00:10:00 status=Alerta score_ml=0.36 motivos=enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T00:20:00 status=Alerta score_ml=0.78 motivos=modelo de ML: score de anomalia 0,78 ≥ 0,55
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T00:30:00 status=Normal score_ml=0.29 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T00:40:00 status=Alerta score_ml=0.29 motivos=enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T00:50:00 status=Alerta score_ml=0.10 motivos=enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T01:00:00 status=Alerta score_ml=0.25 motivos=enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T01:10:00 status=Alerta score_ml=0.09 motivos=enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,711 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T01:20:00 status=Crítico-Manutenção score_ml=0.26 motivos=enrolamento 160,6 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T01:30:00 status=Crítico-Manutenção score_ml=0.15 motivos=enrolamento 161,9 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T01:40:00 status=Crítico-Manutenção score_ml=0.52 motivos=enrolamento 160,1 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T01:50:00 status=Crítico-Manutenção score_ml=0.16 motivos=enrolamento 158,0 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T02:00:00 status=Crítico-Manutenção score_ml=0.33 motivos=enrolamento 160,2 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T02:10:00 status=Crítico-Manutenção score_ml=0.55 motivos=enrolamento 161,0 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C); modelo de ML: score de anomalia 0,55 ≥ 0,55
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T02:20:00 status=Crítico-Manutenção score_ml=0.32 motivos=enrolamento 166,9 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Obstrução da ventilação leitura=2026-11-29T02:30:00 status=Crítico-Manutenção score_ml=0.12 motivos=enrolamento 166,9 °C ≥ desligamento do manual (155 °C); enrolamento ≥ alarme do manual (140 °C)
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T02:40:00 status=Normal score_ml=0.14 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T02:50:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T03:00:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T03:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T03:20:00 status=Normal score_ml=0.09 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T03:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T03:40:00 status=Normal score_ml=0.14 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T03:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T04:00:00 status=Normal score_ml=0.00 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T04:10:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T04:20:00 status=Normal score_ml=0.17 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T04:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,712 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T04:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T04:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T05:00:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T05:10:00 status=Normal score_ml=0.05 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T05:20:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T05:30:00 status=Normal score_ml=0.04 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T05:40:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Pós-manutenção leitura=2026-11-29T05:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T06:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T06:10:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T06:20:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T06:30:00 status=Normal score_ml=0.08 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T06:40:00 status=Normal score_ml=0.17 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T06:50:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T07:00:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T07:10:00 status=Normal score_ml=0.52 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T07:20:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T07:30:00 status=Normal score_ml=0.16 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T07:40:00 status=Normal score_ml=0.13 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T07:50:00 status=Normal score_ml=0.39 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T08:00:00 status=Normal score_ml=0.53 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,713 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T08:10:00 status=Alerta score_ml=0.63 motivos=modelo de ML: score de anomalia 0,63 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T08:20:00 status=Normal score_ml=0.43 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T08:30:00 status=Alerta score_ml=0.66 motivos=modelo de ML: score de anomalia 0,66 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T08:40:00 status=Alerta score_ml=0.74 motivos=modelo de ML: score de anomalia 0,74 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T08:50:00 status=Alerta score_ml=0.80 motivos=modelo de ML: score de anomalia 0,80 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T09:00:00 status=Alerta score_ml=0.73 motivos=modelo de ML: score de anomalia 0,73 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T09:10:00 status=Alerta score_ml=0.65 motivos=modelo de ML: score de anomalia 0,65 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T09:20:00 status=Alerta score_ml=0.82 motivos=modelo de ML: score de anomalia 0,82 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T09:30:00 status=Alerta score_ml=0.68 motivos=modelo de ML: score de anomalia 0,68 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T09:40:00 status=Alerta score_ml=0.87 motivos=modelo de ML: score de anomalia 0,87 ≥ 0,55
+2026-11-30 20:28:25,714 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T09:50:00 status=Alerta score_ml=0.72 motivos=modelo de ML: score de anomalia 0,72 ≥ 0,55
+2026-11-30 20:28:25,715 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T10:00:00 status=Alerta score_ml=0.64 motivos=modelo de ML: score de anomalia 0,64 ≥ 0,55
+2026-11-30 20:28:25,715 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T10:10:00 status=Alerta score_ml=0.73 motivos=modelo de ML: score de anomalia 0,73 ≥ 0,55
+2026-11-30 20:28:25,715 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T10:20:00 status=Alerta score_ml=0.58 motivos=vibração 4,8 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,58 ≥ 0,55
+2026-11-30 20:28:25,715 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T10:30:00 status=Alerta score_ml=0.68 motivos=vibração 4,5 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,68 ≥ 0,55
+2026-11-30 20:28:25,715 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T10:40:00 status=Alerta score_ml=0.63 motivos=vibração 5,0 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,63 ≥ 0,55
+2026-11-30 20:28:25,715 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T10:50:00 status=Alerta score_ml=0.59 motivos=vibração 4,9 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,59 ≥ 0,55
+2026-11-30 20:28:25,715 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T11:00:00 status=Alerta score_ml=0.76 motivos=vibração 5,2 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,76 ≥ 0,55
+2026-11-30 20:28:25,716 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T11:10:00 status=Alerta score_ml=0.83 motivos=vibração 5,2 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,83 ≥ 0,55
+2026-11-30 20:28:25,716 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T11:20:00 status=Alerta score_ml=0.67 motivos=vibração 5,6 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,67 ≥ 0,55
+2026-11-30 20:28:25,716 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T11:30:00 status=Alerta score_ml=0.79 motivos=vibração 5,8 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,79 ≥ 0,55
+2026-11-30 20:28:25,716 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T11:40:00 status=Alerta score_ml=0.69 motivos=vibração 6,6 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,69 ≥ 0,55
+2026-11-30 20:28:25,716 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T11:50:00 status=Alerta score_ml=0.75 motivos=vibração 5,9 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,75 ≥ 0,55
+2026-11-30 20:28:25,716 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T12:00:00 status=Alerta score_ml=0.67 motivos=vibração 5,9 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,67 ≥ 0,55
+2026-11-30 20:28:25,716 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T12:10:00 status=Alerta score_ml=0.87 motivos=vibração 6,4 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,87 ≥ 0,55
+2026-11-30 20:28:25,717 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T12:20:00 status=Alerta score_ml=0.65 motivos=vibração 5,9 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,65 ≥ 0,55
+2026-11-30 20:28:25,717 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T12:30:00 status=Alerta score_ml=0.61 motivos=vibração 6,3 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,61 ≥ 0,55
+2026-11-30 20:28:25,717 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T12:40:00 status=Alerta score_ml=0.70 motivos=vibração 6,8 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,70 ≥ 0,55
+2026-11-30 20:28:25,717 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T12:50:00 status=Alerta score_ml=0.80 motivos=vibração 7,0 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,80 ≥ 0,55
+2026-11-30 20:28:25,718 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T13:00:00 status=Alerta score_ml=0.80 motivos=vibração 6,5 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,80 ≥ 0,55
+2026-11-30 20:28:25,718 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T13:10:00 status=Alerta score_ml=0.76 motivos=vibração 6,8 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,76 ≥ 0,55
+2026-11-30 20:28:25,718 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T13:20:00 status=Alerta score_ml=0.71 motivos=vibração 6,6 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,71 ≥ 0,55
+2026-11-30 20:28:25,718 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T13:30:00 status=Alerta score_ml=0.72 motivos=rolamento ≥ alarme do manual (110 °C); vibração 6,8 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,72 ≥ 0,55
+2026-11-30 20:28:25,718 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T13:40:00 status=Alerta score_ml=0.75 motivos=vibração 6,9 mm/s ≥ 4,5 mm/s; modelo de ML: score de anomalia 0,75 ≥ 0,55
+2026-11-30 20:28:25,718 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T13:50:00 status=Crítico-Manutenção score_ml=0.60 motivos=vibração 7,3 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,60 ≥ 0,55
+2026-11-30 20:28:25,719 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T14:00:00 status=Crítico-Manutenção score_ml=0.81 motivos=vibração 7,3 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,81 ≥ 0,55
+2026-11-30 20:28:25,719 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T14:10:00 status=Crítico-Manutenção score_ml=0.65 motivos=vibração 7,7 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,65 ≥ 0,55
+2026-11-30 20:28:25,719 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T14:20:00 status=Crítico-Manutenção score_ml=0.63 motivos=vibração 8,0 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,63 ≥ 0,55
+2026-11-30 20:28:25,719 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T14:30:00 status=Crítico-Manutenção score_ml=0.68 motivos=vibração 7,8 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,68 ≥ 0,55
+2026-11-30 20:28:25,719 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T14:40:00 status=Crítico-Manutenção score_ml=0.59 motivos=rolamento 122,2 °C ≥ desligamento do manual (120 °C); vibração 8,1 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,59 ≥ 0,55
+2026-11-30 20:28:25,719 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T14:50:00 status=Crítico-Manutenção score_ml=0.70 motivos=rolamento 120,3 °C ≥ desligamento do manual (120 °C); vibração 8,8 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,70 ≥ 0,55
+2026-11-30 20:28:25,720 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T15:00:00 status=Crítico-Manutenção score_ml=0.65 motivos=rolamento 123,1 °C ≥ desligamento do manual (120 °C); vibração 8,0 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,65 ≥ 0,55
+2026-11-30 20:28:25,720 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T15:10:00 status=Crítico-Manutenção score_ml=0.72 motivos=rolamento 123,3 °C ≥ desligamento do manual (120 °C); vibração 8,1 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,72 ≥ 0,55
+2026-11-30 20:28:25,720 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T15:20:00 status=Crítico-Manutenção score_ml=0.70 motivos=rolamento 125,5 °C ≥ desligamento do manual (120 °C); vibração 8,6 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,70 ≥ 0,55
+2026-11-30 20:28:25,720 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T15:30:00 status=Crítico-Manutenção score_ml=0.59 motivos=rolamento 120,7 °C ≥ desligamento do manual (120 °C); vibração 9,1 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,59 ≥ 0,55
+2026-11-30 20:28:25,720 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T15:40:00 status=Crítico-Manutenção score_ml=0.75 motivos=rolamento 127,6 °C ≥ desligamento do manual (120 °C); vibração 8,6 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,75 ≥ 0,55
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Desgaste de rolamento leitura=2026-11-29T15:50:00 status=Crítico-Manutenção score_ml=0.77 motivos=rolamento 130,4 °C ≥ desligamento do manual (120 °C); vibração 9,0 mm/s ≥ 7,1 mm/s (zona de dano); rolamento ≥ alarme do manual (110 °C); modelo de ML: score de anomalia 0,77 ≥ 0,55
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T16:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T16:10:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T16:20:00 status=Normal score_ml=0.17 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T16:30:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T16:40:00 status=Normal score_ml=0.03 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T16:50:00 status=Normal score_ml=0.16 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T17:00:00 status=Normal score_ml=0.01 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T17:10:00 status=Alerta score_ml=0.61 motivos=modelo de ML: score de anomalia 0,61 ≥ 0,55
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T17:20:00 status=Normal score_ml=0.41 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T17:30:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T17:40:00 status=Normal score_ml=0.05 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T17:50:00 status=Normal score_ml=0.30 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T18:00:00 status=Alerta score_ml=0.71 motivos=modelo de ML: score de anomalia 0,71 ≥ 0,55
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T18:10:00 status=Alerta score_ml=0.79 motivos=modelo de ML: score de anomalia 0,79 ≥ 0,55
+2026-11-30 20:28:25,721 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T18:20:00 status=Normal score_ml=0.14 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T18:30:00 status=Alerta score_ml=0.62 motivos=corrente 113% da nominal (≥ 110%); modelo de ML: score de anomalia 0,62 ≥ 0,55
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T18:40:00 status=Normal score_ml=0.04 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T18:50:00 status=Normal score_ml=0.02 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T19:00:00 status=Normal score_ml=0.52 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T19:10:00 status=Normal score_ml=0.14 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T19:20:00 status=Alerta score_ml=0.82 motivos=modelo de ML: score de anomalia 0,82 ≥ 0,55
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T19:30:00 status=Normal score_ml=0.37 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T19:40:00 status=Alerta score_ml=0.79 motivos=corrente 114% da nominal (≥ 110%); modelo de ML: score de anomalia 0,79 ≥ 0,55
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T19:50:00 status=Normal score_ml=0.18 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T20:00:00 status=Normal score_ml=0.43 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T20:10:00 status=Normal score_ml=0.37 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T20:20:00 status=Alerta score_ml=0.69 motivos=modelo de ML: score de anomalia 0,69 ≥ 0,55
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T20:30:00 status=Alerta score_ml=0.60 motivos=corrente 116% da nominal (≥ 110%); modelo de ML: score de anomalia 0,60 ≥ 0,55
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T20:40:00 status=Normal score_ml=0.27 motivos=leituras dentro do baseline operacional
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T20:50:00 status=Alerta score_ml=0.85 motivos=corrente 113% da nominal (≥ 110%); modelo de ML: score de anomalia 0,85 ≥ 0,55
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T21:00:00 status=Crítico-Manutenção score_ml=0.69 motivos=corrente 120% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,69 ≥ 0,55
+2026-11-30 20:28:25,722 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T21:10:00 status=Alerta score_ml=0.63 motivos=modelo de ML: score de anomalia 0,63 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T21:20:00 status=Alerta score_ml=0.66 motivos=corrente 114% da nominal (≥ 110%); modelo de ML: score de anomalia 0,66 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T21:30:00 status=Alerta score_ml=0.66 motivos=corrente 110% da nominal (≥ 110%); modelo de ML: score de anomalia 0,66 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T21:40:00 status=Alerta score_ml=0.61 motivos=corrente 110% da nominal (≥ 110%); modelo de ML: score de anomalia 0,61 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T21:50:00 status=Crítico-Manutenção score_ml=0.82 motivos=corrente 122% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,82 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T22:00:00 status=Alerta score_ml=0.83 motivos=corrente 116% da nominal (≥ 110%); modelo de ML: score de anomalia 0,83 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T22:10:00 status=Crítico-Manutenção score_ml=0.66 motivos=corrente 129% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,66 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T22:20:00 status=Crítico-Manutenção score_ml=0.56 motivos=corrente 121% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,56 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T22:30:00 status=Alerta score_ml=0.65 motivos=corrente 114% da nominal (≥ 110%); modelo de ML: score de anomalia 0,65 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T22:40:00 status=Crítico-Manutenção score_ml=0.74 motivos=corrente 123% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,74 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T22:50:00 status=Crítico-Manutenção score_ml=0.84 motivos=corrente 131% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,84 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T23:00:00 status=Crítico-Manutenção score_ml=0.58 motivos=corrente 123% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,58 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T23:10:00 status=Crítico-Manutenção score_ml=0.82 motivos=corrente 121% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,82 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T23:20:00 status=Crítico-Manutenção score_ml=0.55 motivos=corrente 130% da nominal (≥ 120%), possível sobrecarga
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T23:30:00 status=Alerta score_ml=0.74 motivos=corrente 119% da nominal (≥ 110%); modelo de ML: score de anomalia 0,74 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T23:40:00 status=Crítico-Manutenção score_ml=0.88 motivos=corrente 132% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,88 ≥ 0,55
+2026-11-30 20:28:25,723 | INFO | ativo=MTR-001 cenário=Sobrecarga mecânica leitura=2026-11-29T23:50:00 status=Crítico-Manutenção score_ml=0.85 motivos=corrente 125% da nominal (≥ 120%), possível sobrecarga; modelo de ML: score de anomalia 0,85 ≥ 0,55
+2026-11-30 20:28:25,733 | INFO | avaliação da série: alarme falso=0.0% | falhas detectadas=3/3

@@ -1,0 +1,4 @@
+asset_id,scenario,winding_temp_c,bearing_temp_c,vibration_mm_s,current_a,nominal_current_a,ml_anomaly_score,ml_label
+MTR-001,Normal,82.0,72.0,2.1,28.2,30.0,0.013,normal
+MTR-001,Alerta,142.0,96.0,4.8,34.5,30.0,0.95,anomaly
+MTR-001,Crítico,158.0,123.0,8.7,39.8,30.0,0.95,anomaly

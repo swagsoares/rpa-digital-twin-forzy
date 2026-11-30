@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Twin - Status do Motor</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f7fafc; color: #1a202c; }
+    main { max-width: 1120px; margin: 0 auto; padding: 28px; }
+    h1 { font-size: 26px; margin: 0 0 16px; }
+    h2 { font-size: 18px; margin: 22px 0 8px; }
+    .status { background: #c53030; color: white; padding: 18px; border-radius: 8px; margin-bottom: 14px; }
+    .status strong { display: block; font-size: 24px; margin: 4px 0; }
+    .cards { display: flex; gap: 12px; margin-bottom: 14px; }
+    .card { flex: 1; background: white; border: 1px solid #e2e8f0; border-left: 6px solid; border-radius: 8px; padding: 10px 14px; }
+    .card span { display: block; font-size: 13px; color: #4a5568; } .card b { font-size: 26px; }
+    .info { background: white; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px 10px 30px; font-size: 13.5px; }
+    .info li { margin: 4px 0; }
+    .chart { width: 100%; background: white; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 10px; }
+    .ct { font: bold 13px Arial; fill: #1a202c; } .ax, .hl, .lg { font: 11px Arial; fill: #4a5568; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; min-width: 920px; border-collapse: collapse; background: white; border: 1px solid #e2e8f0; }
+    th, td { padding: 8px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 13px; }
+    th { background: #edf2f7; }
+    .badge { display: inline-block; color: white; padding: 5px 8px; border-radius: 6px; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Digital Twin - Motor MTR-001</h1>
+    <section class="status" aria-live="polite">
+      Estado atual do ativo
+      <strong>Crítico-Manutenção</strong>
+      Última atualização: 2026-11-30T20:27:12
+    </section>
+    <div class="cards"><div class='card' style='border-color:#2f855a'><span>Normal</span><b style='color:#2f855a'>1</b></div><div class='card' style='border-color:#b7791f'><span>Alerta</span><b style='color:#b7791f'>1</b></div><div class='card' style='border-color:#c53030'><span>Crítico-Manutenção</span><b style='color:#c53030'>1</b></div></div>
+    <ul class="info"></ul>
+    
+    <h2>Ocorrências mais recentes</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th><th>Leitura</th><th>Cenário</th><th>Enrolamento</th><th>Rolamento</th>
+            <th>Vibração</th><th>Score ML</th><th>Status</th><th>Ação inicial</th>
+          </tr>
+        </thead>
+        <tbody><tr><td>3</td><td>2026-11-30T20:27:12</td><td>Crítico</td><td>158.0 °C</td><td>123.0 °C</td><td>8.7 mm/s</td><td>0.95</td><td><span class='badge' style='background:#c53030'>Crítico-Manutenção</span></td><td>[Manual WEG, Tabela 10-1] Open and clean the air channels (causa provável: Insufficient cooling due to dirty air channels)</td></tr><tr><td>2</td><td>2026-11-30T20:27:12</td><td>Alerta</td><td>142.0 °C</td><td>96.0 °C</td><td>4.8 mm/s</td><td>0.95</td><td><span class='badge' style='background:#b7791f'>Alerta</span></td><td>[Manual WEG, Tabela 10-1] Open and clean the air channels (causa provável: Insufficient cooling due to dirty air channels)</td></tr><tr><td>1</td><td>2026-11-30T20:27:12</td><td>Normal</td><td>82.0 °C</td><td>72.0 °C</td><td>2.1 mm/s</td><td>0.01</td><td><span class='badge' style='background:#2f855a'>Normal</span></td><td>Manter o monitoramento automático e registrar a leitura no histórico.</td></tr></tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

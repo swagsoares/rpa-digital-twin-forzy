@@ -1,0 +1,6 @@
+{
+  "amostras_normais_nao_vistas": 2000,
+  "taxa_score_acima_0_55": 0.0055,
+  "score_mediano": 0.015,
+  "p99": 0.45
+}

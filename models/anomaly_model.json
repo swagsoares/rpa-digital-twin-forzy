@@ -1,0 +1,15 @@
+{
+  "algoritmo": "IsolationForest",
+  "n_estimators": 300,
+  "amostras_treino": 3000,
+  "features": [
+    "winding_temp_c",
+    "bearing_temp_c",
+    "vibration_mm_s",
+    "current_ratio"
+  ],
+  "semente": 42,
+  "treinado_em_utc": "2026-11-30T23:27:40+00:00",
+  "calibracao": "sigmoide; score 0,5 = percentil 99 do treino normal; 0,95 = ponto extremo de referência",
+  "limiar_rotulo_anomalia": 0.55
+}

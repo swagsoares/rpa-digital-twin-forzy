@@ -1,0 +1,4 @@
+component,application,alarm_c,trip_c,note
+winding,rib_cooled,140,155,Valor extraído automaticamente da tabela do manual oficial.
+bearing,rolling_bearing,110,120,Valor extraído automaticamente da tabela do manual oficial.
+bearing,sleeve_bearing,100,110,Valor extraído automaticamente da tabela do manual oficial.
